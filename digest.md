@@ -1,9 +1,3 @@
 # 🐕 Veille éducation canine
 
-⚠️ Analyse Gemini indisponible.
-
-## Articles détectés
-
-### Comment réagir face à un chien agressif & prévenir les morsures de chiens Stage N°R31AL00066 - Session N°2026-00001 For - Formco
-**Source :** Ministère de l'Agriculture
-**Lien :** https://news.google.com/rss/articles/CBMi2ANBVV95cUxNb0RVdUYwUWpfc0JKbXdPMGJLU1N4eDdfR3EzZnlDNWZadFpDaXMwNGJYRmVnWlNtczZhUlBjNDdqSHllVE1waEtXekdGQVlZamRyLUF6bnpZUW9fbkdzYUNvWDhtcmZ0N0E1N1JfVlQxLWNGNko5ZDUzUnRyNTZ1dzRLLVN0emtzUGgxMWZrZkNkZzJoQjc2anlzZWtfV2h6OTVVRHNVM1JPR29xZml1WlBYYUd1am1GTXlVZEtKTF90SENqaFAyaDZkX3UtTHhfUEpNMTBtWUJFcERGdFZUXzlSY21TdU96cGM4UUxYOTFwWklQUEhxLXdIZm5rUmNlZTVUZW02ZmdRR0FBT0c3dzIya3ROTzBYeVhrSDFLREpGZ0VwV2hRY3hKNThpa2dTa0hldG9oZnZCODhxdG1pQ3E1dTlTR1FOVnJwSk10OFVBZVNCNjIxZ0RmOTlKdWd0TzJEU2taR3E1VFVNcUFCbS1hWkxQdzlRRUg0UHNlWGlZZlY5MnVNdGtzd0QyOXpwU2FfX1ViZHRuejA3cjZ0dGpWcG9ISmVZYmxrbDJVSTdkVTB0U3FSRnZJeGpyZE9jNkl1YUVhTFY4bE5VWGp0MHlVWmd0XzI3?oc=5
+Aucune nouvelle information pertinente n'a été détectée.
